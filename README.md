@@ -22,6 +22,7 @@
 - [التثبيت](#التثبيت)
 - [إذا لم تعمل اللعبة بعد التثبيت](#إذا-لم-تعمل-اللعبة-بعد-التثبيت)
 - [التحقق من الحزمة](#التحقق-من-الحزمة)
+- [لقطات من اللعبة](#لقطات-من-اللعبة)
 - [الإزالة والاستعادة](#الإزالة-والاستعادة)
 - [أسئلة شائعة](#أسئلة-شائعة)
 - [حدود التعريب](#حدود-التعريب)
@@ -115,6 +116,25 @@ certutil -hashfile FiveHeartsS2ArabicPatch.exe SHA256
 ```text
 9fa3d9fccb4ea4e8b2d26b4263f6191179323836206f53d86d7e09f3473308d3
 ```
+
+## لقطات من اللعبة
+
+الصور من داخل اللعبة بعد التعريب. اضغط على أي صورة لعرضها بالحجم الكامل.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-main-menu.webp"><img src="docs/screenshots/01-main-menu.webp" width="420"></a><br><sub>القائمة الرئيسية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/05-chapter-select.webp"><img src="docs/screenshots/05-chapter-select.webp" width="420"></a><br><sub>اختيار الفصل</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/02-choices.webp"><img src="docs/screenshots/02-choices.webp" width="420"></a><br><sub>خيارات الحوار</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/03-dialogue-timer.webp"><img src="docs/screenshots/03-dialogue-timer.webp" width="420"></a><br><sub>الحوارات والترجمة</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/04-subtitles.webp"><img src="docs/screenshots/04-subtitles.webp" width="420"></a><br><sub>الترجمة الفرعية</sub></td>
+<td align="center" width="50%"></td>
+</tr>
+</table>
 
 ## الإزالة والاستعادة
 
