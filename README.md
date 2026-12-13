@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.1**](https://github.com/yumorgan34-netizen/Five-Hearts-Under-One-Roof-S2-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Five-Hearts-Under-One-Roof-S2-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Five-Hearts-Under-One-Roof-S2-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.2**](https://github.com/yumorgan34-netizen/Five-Hearts-Under-One-Roof-S2-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Five-Hearts-Under-One-Roof-S2-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Five-Hearts-Under-One-Roof-S2-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -40,8 +40,8 @@
 | **اللعبة** | Five Hearts Under One Roof Season 2 — خمس قلوب تحت سقف واحد، الموسم الثاني |
 | **المعرّف على Steam** | [3731020](https://store.steampowered.com/app/3731020) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.1 — 2026-12-06 |
-| **حجم التعريب** | 45.1 م.ب |
+| **الإصدار** | v1.2 — 2026-12-13 |
+| **حجم التعريب** | 46.3 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — ملفات ترجمة فقط |
 
 ## ما الذي يشمله
@@ -98,13 +98,13 @@
 قد يصل التحميل ناقصًا إذا انقطع الاتصال. قارن البصمة قبل التشغيل:
 
 ```bat
-certutil -hashfile FiveHeartsUnderOneRoof_S2_Arabic_v1.1.zip SHA256
+certutil -hashfile FiveHeartsUnderOneRoof_S2_Arabic_v1.2.zip SHA256
 ```
 
 البصمة الصحيحة لهذا الإصدار:
 
 ```text
-38030e41cbe921c775f0c90c4d04dcec4a216e5b436a9e86353cc684e917e6a5
+ba70b54e7b40f2c435e995e9f0eadfdabf2c47ce9b93db0d38da911a9af42614
 ```
 
 وللتحقق من المثبّت بعد فك الضغط:
@@ -167,6 +167,10 @@ certutil -hashfile FiveHeartsS2ArabicPatch.exe SHA256
 
 ## سجل التغييرات
 
+### v1.2 — 2026-12-13
+
+- بناء جديد للحزمة والمثبّت، وبصمات محدَّثة في `SHA256SUMS.txt`.
+
 ### v1.1 — 2026-12-06
 
 - تصحيح 59 سطر ترجمة فرعية كان منزاحًا أو مكررًا.
@@ -201,7 +205,7 @@ An Arabic localization for Five Hearts Under One Roof Season 2: 10,723 strings c
 - **Install:** close the game, run `FiveHeartsS2ArabicPatch.exe`, let it find your Steam library (or browse to the folder), press install, then pick Thai (TH) in the in-game language settings — that is the slot the Arabic text lives in.
 - **Uninstall:** run the same tool and press uninstall; it restores the verified original files. Save files are never touched.
 - **If the game stops working:** uninstall the patch first, then verify the game files in Steam. Do not delete the game folder.
-- **Integrity:** `certutil -hashfile FiveHeartsUnderOneRoof_S2_Arabic_v1.1.zip SHA256` should give `38030e41cbe921c775f0c90c4d04dcec4a216e5b436a9e86353cc684e917e6a5`.
+- **Integrity:** `certutil -hashfile FiveHeartsUnderOneRoof_S2_Arabic_v1.2.zip SHA256` should give `ba70b54e7b40f2c435e995e9f0eadfdabf2c47ce9b93db0d38da911a9af42614`.
 
 Download the latest pack from [Releases](https://github.com/yumorgan34-netizen/Five-Hearts-Under-One-Roof-S2-Arabic/releases).
 This pack contains translation files only — no game assets. The game and its assets belong to their owners.
